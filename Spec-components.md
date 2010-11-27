@@ -59,10 +59,23 @@ describe scope.  The body may contain any forms, the last of which will be the v
 
      (with nice-format (java.text.DecimalFormat. "0.00000"))
 
-     (it "prints number nicely"
+     (it "formats numbers nicely"
        (should= "3.14159" (.format @nice-format Math/PI)))
 
 
+## around
+<a name="around"/>
+Declares a function that will be invoked around each characteristic of the containing describe scope.
+The characteristic will be passed in and the around function is responsible for invoking it.
+
+     (declare *the-answer*) ; outside of a describe
+
+     (around [it]
+       (binding [*the-answer* 42]
+         (it)))
+  
+     (it "knows the answer"
+       (should= 42 *the-answer*))
 
 
 
