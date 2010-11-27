@@ -77,6 +77,52 @@ The characteristic will be passed in and the around function is responsible for 
      (it "knows the answer"
        (should= 42 *the-answer*))
 
+# All Together Now
+With all the above components in use like so...
 
+    (ns basics-spec
+      (:use [speclj.core]))
+    
+    
+    (declare *the-answer*)
+    (describe "Calculator"
+    
+      (before (println "A spec is about to be evaluated"))
+      (after (println "A spec has just been evaluated"))
+      (before-all (println "May the spec'ing begin!"))
+      (after-all (println "That's all folks."))
+      (with nice-format (java.text.DecimalFormat. "0.00000"))
+      (around [it]
+        (binding [*the-answer* 42]
+          (it)))
+    
+    
+      (it "adds numbers"
+        (should= 2 (+ 1 1)))
+    
+      (it "formats numbers nicely"
+        (should= "3.14159" (.format @nice-format Math/PI)))
+    
+      (it "knows the answer"
+        (should= 42 *the-answer*))
+      )
+    
+    (run-specs)
 
+We get the following output:
 
+    May the spec'ing begin!
+    A spec is about to be evaluated
+    A spec has just been evaluated
+    .A spec is about to be evaluated
+    A spec has just been evaluated
+    .A spec is about to be evaluated
+    A spec has just been evaluated
+    .That's all folks.
+    
+    
+    Finished in 0.00377 seconds
+    
+    3 examples, 0 failures
+    
+    
