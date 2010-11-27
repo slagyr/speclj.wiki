@@ -31,7 +31,34 @@ Asserts that two forms evaluate to equal values, with the expexcted value as the
 
 <a name="should-not="/>
 ## should-not=
-Asserts that two forms evaluate to equal values, with the expexcted value as the first parameter.
+Asserts that two forms evaluate to inequal values, with the unexpexcted value as the first parameter.
 
      (should-not= 1 1) ; fails
      (should-not= 1 2) ; passes
+
+<a name="should-fail"/>
+## should-fail
+Forces a failure. An optional message may be passed in.
+
+     (should-fail) ; fails
+     (should-fail "my message") ; fails and "my message" is used as failure message
+
+<a name="should-throw"/>
+## should-throw
+  Asserts that a Throwable is throws by the evaluation of a form.
+  When an class is passed, it assets that the thrown Exception is an instance of the class.
+  When a string is also passed, it asserts that the message of the Exception is equal to the string.
+
+    (should-throw (+ 1 1)) ; fails
+    (should-throw (Exception.)) ; passes
+    (should-throw NullPointerException (Exception.)) ; fails
+    (should-throw Exception (NullPointerException.)) ; passes
+    (should-throw Exception "Foo" (Exception. "Bar")) ; fails
+    (should-throw Exception "Foo" (Exception. "Foo")) ; passes
+
+<a name="should-not-throw"/>
+## should-not-throw
+ Asserts that nothing is thrown by the evaluation of a form.
+
+    (should-not-throw (+ 1 1)) ; passes
+    (should-not-throw (Exception.)) ; fails
