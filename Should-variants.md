@@ -1,7 +1,7 @@
 Below is a listing of all the variety of `should` assertions.
 
-* [should](https://github.com/slagyr/speclj/wiki/Should-variants#should)
-* [should-not](https://github.com/slagyr/speclj/wiki/Should-variants#should-not)
+* [should](#should)
+* [should-not](#should-not)
 
 <a name="should"/>
 ## should
