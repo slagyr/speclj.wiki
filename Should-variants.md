@@ -21,3 +21,17 @@ Asserts the falsy-ness of a form
 
      (should true) ; fails
      (should false) ; passes
+
+<a name="should="/>
+## should=
+Asserts that two forms evaluate to equal values, with the expexcted value as the first parameter.
+
+     (should= 1 1) ; passes
+     (should= 1 2) ; fails
+
+<a name="should-not="/>
+## should-not=
+Asserts that two forms evaluate to equal values, with the expexcted value as the first parameter.
+
+     (should-not= 1 1) ; fails
+     (should-not= 1 2) ; passes
