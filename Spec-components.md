@@ -7,6 +7,8 @@ Declares a new spec.  The body can contain any forms that evaluate to spec compo
        ... ; spec components
        )
 
+# Spec Components
+
 * [it](#it)
 
 <a name="it"/>
