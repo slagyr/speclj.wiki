@@ -38,4 +38,32 @@ Declares a function that is invoked after each characteristic in the containing 
 
      (after (println "A spec has just been evaluated"))
 
+## before-all
+<a name="before-all"/>
+Declares a function that is invoked once before any characteristic in the containing describe scope is evaluated. The
+body may consist of any forms, presumably ones that perform side effects.
+
+     (before-all (println "May the spec'ing begin!"))
+
+## after-all
+<a name="after-all"/>
+Declares a function that is invoked once after all the characteristics in the containing describe scope have been
+evaluated.  The body may consist of any forms, presumably ones that perform side effects.
+
+     (after-all (println "That's all folks."))
+
+## with
+<a name="with"/>
+Declares a reference-able symbol that will be lazily evaluated once per characteristic of the containing 
+describe scope.  The body may contain any forms, the last of which will be the value of the dereferenced symbol.
+
+     (with nice-format (java.text.DecimalFormat. "0.00000"))
+
+     (it "prints number nicely"
+       (should= "3.14159" (.format @nice-format Math/PI)))
+
+
+
+
+
 
