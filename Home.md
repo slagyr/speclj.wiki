@@ -1,4 +1,7 @@
 Welcome to the **specj ** wiki!
 ======================================
 ### speclj (pronounced "speckle" [spek-uhl]) ###
-It's a TDD/BDD framework for [Clojure](http://clojure.org/).  Based quite loyally on [RSpec](http://rspec.info/).
+It's a TDD/BDD framework for [Clojure](http://clojure.org/).  Based on [RSpec](http://rspec.info/).
+
+* [[`should` variants]]
+* [[Command Line Options]]
