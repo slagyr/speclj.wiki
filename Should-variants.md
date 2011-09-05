@@ -19,8 +19,8 @@ Asserts the truthy-ness of a form
 ## should-not
 Asserts the falsy-ness of a form
 
-     (should true) ; fails
-     (should false) ; passes
+     (should-not true) ; fails
+     (should-not false) ; passes
 
 <a name="should="/>
 ## should=
