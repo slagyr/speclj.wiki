@@ -24,7 +24,7 @@ Asserts the falsy-ness of a form
 
 <a name="should="/>
 ## should=
-Asserts that two forms evaluate to equal values, with the expexcted value as the first parameter.
+Asserts that two forms evaluate to equal values, with the expexcted value as the second parameter.
 
      (should= 1 1) ; passes
      (should= 1 2) ; fails
