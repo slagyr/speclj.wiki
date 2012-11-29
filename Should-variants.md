@@ -4,6 +4,7 @@ Below is a listing of all the variety of `should` assertions.
 * [should-not](#should-not)
 * [should=](#should=)
 * [should-not=](#should-not=)
+* [should-contain](#should-contain)
 * [should-fail](#should-fail)
 * [should-throw](#should-throw)
 * [should-not-throw](#should-not-throw)
@@ -35,6 +36,13 @@ Asserts that two forms evaluate to inequal values, with the unexpexcted value as
 
      (should-not= 1 1) ; fails
      (should-not= 1 2) ; passes
+
+<a name="should-contain"/>
+## should-contain
+Asserts that a string is a substring of another.
+
+     (should-contain "z" "foo") ; fails
+     (should-contain "f" "foo") ; passes
 
 <a name="should-fail"/>
 ## should-fail
