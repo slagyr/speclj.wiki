@@ -42,10 +42,10 @@ Asserts that two forms evaluate to inequal values, with the unexpexcted value as
 ## should-contain
 Multi-purpose assertion of containment.  Works strings, regular expressions, sequences, and maps.
 
-  (should-contain "foo" "foobar")            ; looks for sub-string
-  (should-contain #"hello.*" "hello, world") ; looks for regular expression
-  (should-contain :foo {:foo :bar})          ; looks for a key in a map
-  (should-contain 3 [1 2 3 4])               ; looks for an object in a collection"
+     (should-contain "foo" "foobar")            ; looks for sub-string
+     (should-contain #"hello.*" "hello, world") ; looks for regular expression
+     (should-contain :foo {:foo :bar})          ; looks for a key in a map
+     (should-contain 3 [1 2 3 4])               ; looks for an object in a collection"
 
 <a name="should-not-contain"/>
 ## should-not-contain
