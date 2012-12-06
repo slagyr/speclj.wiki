@@ -5,7 +5,7 @@ Below is a listing of all the variety of `should` assertions.
 * [should=](#should=)
 * [should-not=](#should-not=)
 * [should-contain](#should-contain)
-* [should-contain](#should-not-contain)
+* [should-not-contain](#should-not-contain)
 * [should-fail](#should-fail)
 * [should-throw](#should-throw)
 * [should-not-throw](#should-not-throw)
