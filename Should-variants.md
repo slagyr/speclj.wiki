@@ -5,6 +5,7 @@ Below is a listing of all the variety of `should` assertions.
 * [should=](#should=)
 * [should-not=](#should-not=)
 * [should-contain](#should-contain)
+* [should-contain](#should-not-contain)
 * [should-fail](#should-fail)
 * [should-throw](#should-throw)
 * [should-not-throw](#should-not-throw)
@@ -39,10 +40,16 @@ Asserts that two forms evaluate to inequal values, with the unexpexcted value as
 
 <a name="should-contain"/>
 ## should-contain
-Asserts that a string is a substring of another.
+Multi-purpose assertion of containment.  Works strings, regular expressions, sequences, and maps.
 
-     (should-contain "z" "foo") ; fails
-     (should-contain "f" "foo") ; passes
+  (should-contain "foo" "foobar")            ; looks for sub-string
+  (should-contain #"hello.*" "hello, world") ; looks for regular expression
+  (should-contain :foo {:foo :bar})          ; looks for a key in a map
+  (should-contain 3 [1 2 3 4])               ; looks for an object in a collection"
+
+<a name="should-not-contain"/>
+## should-not-contain
+Multi-purpose assertion of non-containment.  See [should-contain](#should-contain) as an example of opposite behavior.
 
 <a name="should-fail"/>
 ## should-fail
