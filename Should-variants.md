@@ -4,6 +4,8 @@ Below is a listing of all the variety of `should` assertions.
 * [should-not](#should-not)
 * [should=](#should=)
 * [should-not=](#should-not=)
+* [should==](#should==)
+* [should-not==](#should-not==)
 * [should-contain](#should-contain)
 * [should-not-contain](#should-not-contain)
 * [should-fail](#should-fail)
@@ -37,6 +39,30 @@ Asserts that two forms evaluate to inequal values, with the unexpexcted value as
 
      (should-not= 1 1) ; fails
      (should-not= 1 2) ; passes
+
+<a name="should=="/>
+## should==
+"Asserts 'equivalency'.
+When passed collections it will check that they have the same contents.
+For anything else it will assert that clojure.core/== returns true."
+
+     (should== 1 1.0) ; passes
+     (should== 1 2) ; fails
+     (should== [1 2] '(2 1)) ; passes
+     (should== [1 2] [3 4]) ; fails
+     (should== [1 2] [1 1 2]) ; fails
+
+<a name="should-not=="/>
+## should-not==
+"Asserts 'non-equivalency'.
+When passed collections it will check that they do NOT have the same contents.
+For anything else it will assert that clojure.core/== returns false."
+
+     (should-not== 1 1.0) ; fails
+     (should-not== 1 2) ; passes
+     (should-not== [1 2] '(2 1)) ; fails
+     (should-not== [1 2] [3 4]) ; passes
+     (should-not== [1 2] [1 1 2]) ; passes
 
 <a name="should-contain"/>
 ## should-contain
