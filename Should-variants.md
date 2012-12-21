@@ -43,7 +43,9 @@ Asserts that two forms evaluate to inequal values, with the unexpexcted value as
 <a name="should=="/>
 ## should==
 "Asserts 'equivalency'.
+
 When passed collections it will check that they have the same contents.
+
 For anything else it will assert that clojure.core/== returns true."
 
      (should== 1 1.0) ; passes
@@ -55,7 +57,9 @@ For anything else it will assert that clojure.core/== returns true."
 <a name="should-not=="/>
 ## should-not==
 "Asserts 'non-equivalency'.
+
 When passed collections it will check that they do NOT have the same contents.
+
 For anything else it will assert that clojure.core/== returns false."
 
      (should-not== 1 1.0) ; fails
