@@ -16,29 +16,37 @@ Below is a listing of all the variety of `should` assertions.
 ## should
 Asserts the truthy-ness of a form
 
-     (should true) ; passes
-     (should false) ; fails
+```clojure
+(should true) ; passes
+(should false) ; fails
+```
 
 <a name="should-not"/>
 ## should-not
 Asserts the falsy-ness of a form
 
-     (should-not true) ; fails
-     (should-not false) ; passes
+```clojure
+(should-not true) ; fails
+(should-not false) ; passes
+```
 
 <a name="should="/>
 ## should=
 Asserts that two forms evaluate to equal values, with the expexcted value as the first parameter.
 
-     (should= 1 1) ; passes
-     (should= 1 2) ; fails
+```clojure
+(should= 1 1) ; passes
+(should= 1 2) ; fails
+```
 
 <a name="should-not="/>
 ## should-not=
 Asserts that two forms evaluate to inequal values, with the unexpexcted value as the first parameter.
 
-     (should-not= 1 1) ; fails
-     (should-not= 1 2) ; passes
+```clojure
+(should-not= 1 1) ; fails
+(should-not= 1 2) ; passes
+```
 
 <a name="should=="/>
 ## should==
@@ -48,11 +56,13 @@ When passed collections it will check that they have the same contents.
 
 For anything else it will assert that clojure.core/== returns true."
 
-     (should== 1 1.0) ; passes
-     (should== 1 2) ; fails
-     (should== [1 2] '(2 1)) ; passes
-     (should== [1 2] [3 4]) ; fails
-     (should== [1 2] [1 1 2]) ; fails
+```clojure
+(should== 1 1.0) ; passes
+(should== 1 2) ; fails
+(should== [1 2] '(2 1)) ; passes
+(should== [1 2] [3 4]) ; fails
+(should== [1 2] [1 1 2]) ; fails
+```
 
 <a name="should-not=="/>
 ## should-not==
@@ -62,20 +72,24 @@ When passed collections it will check that they do NOT have the same contents.
 
 For anything else it will assert that clojure.core/== returns false."
 
-     (should-not== 1 1.0) ; fails
-     (should-not== 1 2) ; passes
-     (should-not== [1 2] '(2 1)) ; fails
-     (should-not== [1 2] [3 4]) ; passes
-     (should-not== [1 2] [1 1 2]) ; passes
+```clojure
+(should-not== 1 1.0) ; fails
+(should-not== 1 2) ; passes
+(should-not== [1 2] '(2 1)) ; fails
+(should-not== [1 2] [3 4]) ; passes
+(should-not== [1 2] [1 1 2]) ; passes
+```
 
 <a name="should-contain"/>
 ## should-contain
 Multi-purpose assertion of containment.  Works strings, regular expressions, sequences, and maps.
 
-     (should-contain "foo" "foobar")            ; looks for sub-string
-     (should-contain #"hello.*" "hello, world") ; looks for regular expression
-     (should-contain :foo {:foo :bar})          ; looks for a key in a map
-     (should-contain 3 [1 2 3 4])               ; looks for an object in a collection"
+```clojure
+(should-contain "foo" "foobar")            ; looks for sub-string
+(should-contain #"hello.*" "hello, world") ; looks for regular expression
+(should-contain :foo {:foo :bar})          ; looks for a key in a map
+(should-contain 3 [1 2 3 4])               ; looks for an object in a collection"
+```
 
 <a name="should-not-contain"/>
 ## should-not-contain
@@ -85,8 +99,10 @@ Multi-purpose assertion of non-containment.  See [should-contain](#should-contai
 ## should-fail
 Forces a failure. An optional message may be passed in.
 
-     (should-fail) ; fails
-     (should-fail "my message") ; fails and "my message" is used as failure message
+```clojure
+(should-fail) ; fails
+(should-fail "my message") ; fails and "my message" is used as failure message
+```
 
 <a name="should-throw"/>
 ## should-throw
@@ -96,16 +112,20 @@ Forces a failure. An optional message may be passed in.
 
   When a string is also passed, it asserts that the message of the Exception is equal to the string.
 
-    (should-throw (+ 1 1)) ; fails
-    (should-throw (Exception.)) ; passes
-    (should-throw NullPointerException (Exception.)) ; fails
-    (should-throw Exception (NullPointerException.)) ; passes
-    (should-throw Exception "Foo" (Exception. "Bar")) ; fails
-    (should-throw Exception "Foo" (Exception. "Foo")) ; passes
+```clojure
+(should-throw (+ 1 1)) ; fails
+(should-throw (Exception.)) ; passes
+(should-throw NullPointerException (Exception.)) ; fails
+(should-throw Exception (NullPointerException.)) ; passes
+(should-throw Exception "Foo" (Exception. "Bar")) ; fails
+(should-throw Exception "Foo" (Exception. "Foo")) ; passes
+```
 
 <a name="should-not-throw"/>
 ## should-not-throw
  Asserts that nothing is thrown by the evaluation of a form.
 
-    (should-not-throw (+ 1 1)) ; passes
-    (should-not-throw (Exception.)) ; fails
+```clojure
+(should-not-throw (+ 1 1)) ; passes
+(should-not-throw (Exception.)) ; fails
+```
