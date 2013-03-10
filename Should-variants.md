@@ -41,7 +41,7 @@ Asserts that two forms evaluate to equal values, with the expected value as the 
 
 <a name="should-not="/>
 ## should-not=
-Asserts that two forms evaluate to inequal values, with the unexpexcted value as the first parameter.
+Asserts that two forms evaluate to inequal values, with the unexpected value as the first parameter.
 
 ```clojure
 (should-not= 1 1) ; fails
