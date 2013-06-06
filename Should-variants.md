@@ -1,6 +1,7 @@
 Below is a listing of all the variety of `should` assertions.
 
-* [should-satisfy](#should-satisfy)
+* [should-be](#should-be)
+* [should-not-be](#should-not-be)
 * [should](#should)
 * [should-not](#should-not)
 * [should=](#should=)
@@ -13,13 +14,22 @@ Below is a listing of all the variety of `should` assertions.
 * [should-throw](#should-throw)
 * [should-not-throw](#should-not-throw)
 
-<a name="should-satisfy"/>
-## should-satisfy
+<a name="should-be"/>
+## should-be
 Asserts that a form satisfies a function
 
 ```clojure
-(should-satisfy empty? []) ; passes
-(should-satisfy empty? [1 2 3]) ; fails
+(should-be empty? []) ; passes
+(should-be empty? [1 2 3]) ; fails
+```
+
+<a name="should-not-be"/>
+## should-be
+Asserts that a form does not satisfy a function
+
+```clojure
+(should-not-be empty? []) ; fails
+(should-not-be empty? [1 2 3]) ; passes
 ```
 
 <a name="should"/>
