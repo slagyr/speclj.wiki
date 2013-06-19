@@ -24,7 +24,7 @@ Asserts that a form satisfies a function
 ```
 
 <a name="should-not-be"/>
-## should-be
+## should-not-be
 Asserts that a form does not satisfy a function
 
 ```clojure
