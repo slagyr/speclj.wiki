@@ -126,9 +126,9 @@ Forces a failure. An optional message may be passed in.
 
 <a name="should-throw"/>
 ## should-throw
-  Asserts that a Throwable is throws by the evaluation of a form.
+  Asserts that a Throwable is thrown by the evaluation of a form.
 
-  When an class is passed, it assets that the thrown Exception is an instance of the class.
+  When an class is passed, it asserts that the thrown Exception is an instance of the class.
 
   When a string is also passed, it asserts that the message of the Exception is equal to the string.
 
