@@ -1,7 +1,7 @@
 Below is a listing of all the "spec components" allowed in a `describe`.  But first let's define `describe`.
 
 ## describe
-Declares a new spec.  The body can contain any forms that evaluate to spec compoenents (it, before, after, with ...).
+Declares a new spec.  The body can contain any forms that evaluate to spec components (it, before, after, with ...).
 
      (describe "Calculator"
        ... ; spec components
