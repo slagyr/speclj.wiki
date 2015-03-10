@@ -1,3 +1,11 @@
+**DEPRECATED**
+
+See [API Documentation](http://micahmartin.com/speclj/speclj.core.html) instead.
+
+
+***
+
+
 Below is a listing of all the "spec components" allowed in a `describe`.  But first let's define `describe`.
 
 ## describe
