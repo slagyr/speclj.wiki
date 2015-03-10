@@ -1,3 +1,6 @@
+**DEPRECATED**
+See [https://github.com/ecmendenhall/specljs-template](https://github.com/ecmendenhall/specljs-template) instead.
+
 Below is a listing of all the variety of `should` assertions.
 
 * [should-be](#should-be)
