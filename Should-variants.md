@@ -1,5 +1,5 @@
 **DEPRECATED**
-See [https://github.com/ecmendenhall/specljs-template](https://github.com/ecmendenhall/specljs-template) instead.
+See [API Documentation][http://micahmartin.com/speclj/speclj.core.html] instead.
 
 Below is a listing of all the variety of `should` assertions.
 
