@@ -2,6 +2,10 @@
 
 See [API Documentation](http://micahmartin.com/speclj/speclj.core.html) instead.
 
+
+***
+
+
 Below is a listing of all the variety of `should` assertions.
 
 * [should-be](#should-be)
